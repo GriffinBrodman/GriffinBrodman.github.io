@@ -2,16 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
 <title>Egg</title>
 <!-- The dev server: npx vite, then /egg.html. Its own build: tools/deploy-egg.sh (vite.egg.config.ts). -->
 <style>
-  html, body { margin: 0; height: 100%; overflow: hidden; background: #7f8ea8; font: 13px 'Segoe UI', system-ui, sans-serif; }
-  #view { display: block; width: 100vw; height: 100vh; touch-action: none; cursor: grab; outline: none; }
+  html, body { margin: 0; height: 100%; overflow: hidden; overscroll-behavior: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; background: #7f8ea8; font: 13px 'Segoe UI', system-ui, sans-serif; }
+  #view { display: block; width: 100vw; height: 100vh; height: 100dvh; touch-action: none; cursor: grab; outline: none; }
   #view.drag { cursor: grabbing; }
   #view.turn { cursor: ew-resize; }
 </style>
-  <script type="module" crossorigin src="./assets/egg-b4OsNATm.js"></script>
+  <script type="module" crossorigin src="./assets/egg-w0-cnFYR.js"></script>
 </head>
 <body>
 <canvas id="view" tabindex="0"></canvas>
