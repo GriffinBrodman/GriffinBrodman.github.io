@@ -1,0 +1,1 @@
+window.LD=window.LD||{};window.LD["daybook/h18/58"]={"day":28,"label":"Day 28","title":"Season 2, day 28, hour by hour","blocks":[{"act":"delve","label":"Underground","from":6.0,"to":18.0,"line":"Spent the day in the Ashveil Crypts."}],"evening":{"kind":"dungeon","line":"Camped in the Ashveil Crypts"},"wday":58};
