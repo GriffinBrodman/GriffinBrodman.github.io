@@ -1,0 +1,102 @@
+// Hand-made pets. To add one: copy an entry, draw frames as pixel strings (one char = one pixel,
+// '.' = transparent, other chars map through `palette`), then assign it to a player:
+//   node server/admin.js pet <playerName> <petId>
+// Frames face RIGHT; the game mirrors them for left. `walk` loops, `sit` is the idle pose.
+// Optional `speed` (px/s) and `hop: true` (bouncy movement, good for frogs/bunnies).
+
+const PET_DEFS = {
+  cat_black: {
+    name: 'Black Cat',
+    palette: { k: '#1d1626', s: '#3a2f4a', g: '#c9f264', p: '#f29bb5' },
+    walk: [
+      [
+        '................',
+        '...........k..k.',
+        '...........kkkk.',
+        '..........kkkkk.',
+        '..........kgkgk.',
+        '.k........kkpkk.',
+        'k..........kkk..',
+        'k..kkkkkkkkkkk..',
+        '.kkksssskkkkk...',
+        '..kkkkkkkkkkk...',
+        '..kk.k....k.kk..',
+        '..k..k....k..k..',
+      ],
+      [
+        '................',
+        '...........k..k.',
+        '...........kkkk.',
+        '..........kkkkk.',
+        '..........kgkgk.',
+        '..........kkpkk.',
+        '.k.........kkk..',
+        'k..kkkkkkkkkkk..',
+        'k.kksssskkkkk...',
+        '.kkkkkkkkkkkk...',
+        '...kk.k..k.kk...',
+        '...k..k..k..k...',
+      ],
+    ],
+    sit: [
+      '................',
+      '................',
+      '........k..k....',
+      '........kkkk....',
+      '.......kkkkkk...',
+      '.......kgkkgk...',
+      '.......kkpkkk...',
+      '........kkkk....',
+      '.......kksskk...',
+      '..k...kkksskkk..',
+      '..k...kkkkkkkk..',
+      '...kkkkk.kk.kk..',
+    ],
+    speed: 34,
+  },
+  frog_moss: {
+    name: 'Moss Frog',
+    palette: { g: '#5fa84a', d: '#3b6e34', l: '#a6d96a', k: '#1d1626', w: '#f4f1de', c: '#e8a0a0' },
+    walk: [
+      [
+        '................',
+        '................',
+        '.....ww..ww.....',
+        '....wkw..wkw....',
+        '....gggggggg....',
+        '...gggggggggg...',
+        '...gcggggggcg...',
+        '..dgggllllgggd..',
+        '..dggllllllggd..',
+        '...dd......dd...',
+      ],
+      [
+        '................',
+        '.....ww..ww.....',
+        '....wkw..wkw....',
+        '....gggggggg....',
+        '...gggggggggg...',
+        '...gcggggggcg...',
+        '...ggllllllgg...',
+        '..dd.llllll.dd..',
+        '.dd..........dd.',
+        '................',
+      ],
+    ],
+    sit: [
+      '................',
+      '................',
+      '.....ww..ww.....',
+      '....wkw..wkw....',
+      '....gggggggg....',
+      '...gggggggggg...',
+      '...gcggggggcg...',
+      '..dgggllllgggd..',
+      '..dggllllllggd..',
+      '...dd......dd...',
+    ],
+    speed: 26, hop: true,
+  },
+};
+
+export const PETS = Object.assign(Object.create(null), PET_DEFS);

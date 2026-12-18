@@ -1,0 +1,2 @@
+The Coven web demo, build eea7005, 2026-12-18T20:46:04.903Z
+sql.js 1.17.0 (MIT) in demo/vendor

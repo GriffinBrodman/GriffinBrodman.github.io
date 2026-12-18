@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Coven: demo</title>
+<meta name="description" content="A cozy pixel-art house for five tarot-reading witches. Demo build eea7005: runs entirely in your browser.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%23f2ead0'/><circle cx='11' cy='6' r='6' fill='%233b2f55'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game" aria-label="The Coven house"></canvas>
+<div id="hud" hidden></div>
+<div id="panel-root"></div>
+<div id="toasts" aria-live="polite"></div>
+<div id="boot"><div class="boot-moon"></div><p>opening the door…</p></div>
+<script src="demo/vendor/sql-wasm.js"></script>
+<script type="module" src="main.js"></script>
+</body>
+</html>
