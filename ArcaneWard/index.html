@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Arcane Ward</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#051421">
+  <meta name="apple-mobile-web-app-title" content="Arcane Ward">
+  <link rel="apple-touch-icon" href="/ArcaneWard/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/ArcaneWard/favicon-32.png">
+  <!-- No web manifest on purpose: its start_url could replace the ?go address that the saved icon needs. -->
+  <script>
+    // Every visit goes straight to the app, except a first visit on an iPhone or iPad. That one stays here,
+    // because Safari has to be on this page to save this icon. The address gains ?go, so the saved icon skips this page.
+    var APP = 'https://claude.ai/artifact/8bYjkFsRMYc9J5NwZ56hq5';
+    var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+    var go = new URLSearchParams(location.search).has('go');
+    if (!ios || go || navigator.standalone) {
+      document.documentElement.className = 'going';
+      location.replace(APP);
+    } else {
+      history.replaceState(null, '', '/ArcaneWard/?go');
+    }
+  </script>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; color: #e3f7f5;
+      padding: 24px max(24px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) max(24px, env(safe-area-inset-left));
+      background: #051421 radial-gradient(circle at 50% 30%, #0c3f55, #051421 75%) no-repeat; font: 18px/1.45 -apple-system, system-ui, sans-serif; }
+    main { width: 100%; max-width: 360px; text-align: center; }
+    img { width: 120px; height: 120px; border-radius: 27px; }
+    h1 { margin: 16px 0 24px; font-size: 30px; line-height: 1.15; }
+    h2 { margin: 0 0 8px; font-size: 18px; }
+    ol { margin: 0 0 28px; padding-left: 26px; text-align: left; }
+    li { margin: 8px 0; }
+    a { display: block; padding: 15px; border-radius: 14px; background: #8ffff0; color: #052a33; font-weight: 700; text-decoration: none; }
+    a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    .going .setup { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="/ArcaneWard/apple-touch-icon.png" alt="">
+    <h1>Arcane Ward</h1>
+    <section class="setup">
+      <h2>Put it on your home screen</h2>
+      <ol>
+        <li>In Safari, tap <b>Share</b>. It may be under the <b>•••</b> button.</li>
+        <li>Tap <b>Add to Home Screen</b>.</li>
+        <li>If you see <b>Open as Web App</b>, turn it off, so it opens in Safari where you’re signed in.</li>
+        <li>Tap <b>Add</b>.</li>
+      </ol>
+    </section>
+    <a href="https://claude.ai/artifact/8bYjkFsRMYc9J5NwZ56hq5">Open Arcane Ward</a>
+  </main>
+</body>
+</html>
